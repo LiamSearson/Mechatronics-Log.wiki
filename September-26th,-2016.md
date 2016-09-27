@@ -4,7 +4,7 @@ Today we began debugging Console 10 for problems. This is an image of the entire
 ![](https://s15.postimg.org/ypxtv9fh7/IMG_20160926_113423.jpg)
 
 
-### This is where we encountered the problem: after clicking a certain button, the entire UI would freeze until we refreshed it. It was supposed to prevent player response until one of the objects in the console (a metal plate) stopped spinning, but would still prevent action even after the plate had stopped spinning. This is shown by the loading symbol, preventing any buttons from being pressed.
+This is where we encountered the problem: after clicking a certain button, the entire UI would freeze until we refreshed it. It was supposed to prevent player response until one of the objects in the console (a metal plate) stopped spinning, but would still prevent action even after the plate had stopped spinning. This is shown by the loading symbol, preventing any buttons from being pressed.
 
 ![](https://s15.postimg.org/8kb66goez/IMG_20160926_113448.jpg)
 
