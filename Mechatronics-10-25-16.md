@@ -30,4 +30,4 @@ Later, Jack and I performed tests, manually connecting the motor to a power sour
 
 A video of the wave pendulum
 
-![](https://www.youtube.com/watch?v=FNRZV96G1Ys)
+[![](https://img.youtube.com/vi/FNRZV96G1Ys/0.jpg)](https://www.youtube.com/watch?v=FNRZV96G1Ys)
