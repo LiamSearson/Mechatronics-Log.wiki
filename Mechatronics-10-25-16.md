@@ -27,3 +27,7 @@ A closer look, determining the problem
 Later, Jack and I performed tests, manually connecting the motor to a power source for direct control. I turned on the cars to make them go at full speed while he measured the RPM of the cars, which he needed in order to fix the issues with them.
 
 ![](https://s22.postimg.org/gfpm5y8cx/IMG_20161025_202611_01.jpg)
+
+A video of the wave pendulum
+
+![](https://www.youtube.com/watch?v=FNRZV96G1Ys)
