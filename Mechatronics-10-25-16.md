@@ -20,7 +20,7 @@ Jack Wang's contribution to the project - we found a part of the machine unable 
 
 ![](https://s13.postimg.org/rlivb1d0n/IMG_20161004_105736.jpg)
 
-A closer look, determining the problem
+A closer look, determining the problem:
 
 ![](https://s13.postimg.org/f86144nc7/IMG_20161004_105739.jpg)
 
@@ -28,6 +28,14 @@ Later, Jack and I performed tests, manually connecting the motor to a power sour
 
 ![](https://s22.postimg.org/gfpm5y8cx/IMG_20161025_202611_01.jpg)
 
-A video of the wave pendulum
+A video of the wave pendulum:
 
 [![](https://img.youtube.com/vi/FNRZV96G1Ys/0.jpg)](https://www.youtube.com/watch?v=FNRZV96G1Ys)
+
+A video of testing the 'Pachinko' game on Console 3 after coding it:
+
+[![](https://img.youtube.com/vi/VRt9fAzVQW4/0.jpg)](https://www.youtube.com/watch?v=VRt9fAzVQW4)
+
+A video of Kevin attempting a high score at the Shoot The Moon game on Console 3:
+
+[![](https://img.youtube.com/vi/6p_8OuoJgQ4/0.jpg)](https://www.youtube.com/watch?v=6p_8OuoJgQ4)
