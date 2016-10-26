@@ -15,3 +15,15 @@ Looking at the log output on Google Chrome, we found the same issue we had been 
 Fixing the problem - now we are able to transition to the scene we need, and return to open the previous scenes, for example the wave pendulum scene as pictured.
 
 ![](https://s13.postimg.org/tsrpcp7on/IMG_20161004_105749.jpg)
+
+Jack Wang's contribution to the project - we found a part of the machine unable to function, and we learned it was scheduled to be removed and repaired. Meanwhile, we had to work around having one less part of a machine while we continued on the rest of it.
+
+![](https://s13.postimg.org/rlivb1d0n/IMG_20161004_105736.jpg)
+
+A closer look, determining the problem
+
+![](https://s13.postimg.org/f86144nc7/IMG_20161004_105739.jpg)
+
+Later, Jack and I performed tests, manually connecting the motor to a power source for direct control. I turned on the cars to make them go at full speed while he measured the RPM of the cars, which he needed in order to fix the issues with them.
+
+![](https://s22.postimg.org/gfpm5y8cx/IMG_20161025_202611_01.jpg)
