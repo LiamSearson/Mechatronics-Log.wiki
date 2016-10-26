@@ -10,5 +10,5 @@ This is one of the problems we noticed, where if we wanted to open the scene on 
 
 Looking at the log output on Google Chrome, we found the same issue we had been getting many times before - "cannot read property 'width' of undefined." We eventually fixed this by searching through the code we had written until we found a piece where we had not created an object correctly.
 
-1[](https://s13.postimg.org/rdzts9rfr/IMG_20161004_105901.jpg)
+[](https://s13.postimg.org/rdzts9rfr/IMG_20161004_105901.jpg)
 
