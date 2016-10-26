@@ -12,3 +12,6 @@ Looking at the log output on Google Chrome, we found the same issue we had been 
 
 ![](https://s13.postimg.org/rdzts9rfr/IMG_20161004_105901.jpg)
 
+Fixing the problem - now we are able to transition to the scene we need, and return to open the previous scenes, for example the wave pendulum scene as pictured.
+
+![](https://s13.postimg.org/tsrpcp7on/IMG_20161004_105749.jpg)
