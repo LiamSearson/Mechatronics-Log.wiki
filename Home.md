@@ -13,3 +13,5 @@
 [2 November 2016 - Console 06: maze, randomization, micro-stepping](https://github.com/LiamSearson/Mechatronics-Log/wiki/11-2-2016)
 
 [4 November 2016 - Console 06: resetting values, randomization](https://github.com/LiamSearson/Mechatronics-Log/wiki/11-4-2016)
+
+[7 November 2016 - Console 06: randomization, ball-checking](https://github.com/LiamSearson/Mechatronics-Log/wiki/11-7-2016)
