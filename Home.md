@@ -17,3 +17,5 @@
 [7 November 2016 - Console 06: randomization, ball-checking](https://github.com/LiamSearson/Mechatronics-Log/wiki/11-07-2016)
 
 [9 November 2016 - Console 06: Golf game difficulty](https://github.com/LiamSearson/Mechatronics-Log/wiki/11-09-2016)
+
+[10 November 2016 - Console 06: Shift to ensure progress](https://github.com/LiamSearson/Mechatronics-Log/wiki/11-10-2016)
