@@ -10,10 +10,10 @@
 
 ###November:
 
-[2 November 2016 - Console 06: maze, randomization, micro-stepping](https://github.com/LiamSearson/Mechatronics-Log/wiki/11-2-2016)
+[2 November 2016 - Console 06: maze, randomization, micro-stepping](https://github.com/LiamSearson/Mechatronics-Log/wiki/11-02-2016)
 
-[4 November 2016 - Console 06: resetting values, randomization](https://github.com/LiamSearson/Mechatronics-Log/wiki/11-4-2016)
+[4 November 2016 - Console 06: resetting values, randomization](https://github.com/LiamSearson/Mechatronics-Log/wiki/11-04-2016)
 
-[7 November 2016 - Console 06: randomization, ball-checking](https://github.com/LiamSearson/Mechatronics-Log/wiki/11-7-2016)
+[7 November 2016 - Console 06: randomization, ball-checking](https://github.com/LiamSearson/Mechatronics-Log/wiki/11-07-2016)
 
-[9 November 2016 - Console 06: Golf game difficulty](https://github.com/LiamSearson/Mechatronics-Log/wiki/11-9-2016)
+[9 November 2016 - Console 06: Golf game difficulty](https://github.com/LiamSearson/Mechatronics-Log/wiki/11-09-2016)
