@@ -21,3 +21,5 @@
 [10 November 2016 - Console 06: Shift to ensure progress](https://github.com/LiamSearson/Mechatronics-Log/wiki/11-10-2016)
 
 [14 November 2016 - Console 06: Arm positions + testing](https://github.com/LiamSearson/Mechatronics-Log/wiki/11-14-2016)
+
+[16 November 2016 - Console 06: Arm UI](https://github.com/LiamSearson/Mechatronics-Log/wiki/11-16-2016)
