@@ -23,3 +23,5 @@
 [14 November 2016 - Console 06: Arm positions + testing](https://github.com/LiamSearson/Mechatronics-Log/wiki/2016-11-14)
 
 [16 November 2016 - Console 06: Arm UI](https://github.com/LiamSearson/Mechatronics-Log/wiki/2016-11-16)
+
+[28 November 2016 through 5 December 2016 - Console 06: Collision avoidance, new UIs, and errors](https://github.com/LiamSearson/Mechatronics-Log/wiki/2016-11-28-to-2016-12-05)
