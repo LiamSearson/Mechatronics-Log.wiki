@@ -33,3 +33,5 @@
 ##2016:
 
 ###January:
+
+[3 January 2017 through 11 January 2017 - Aesthetics, Ballchecking, Maze](https://github.com/LiamSearson/Mechatronics-Log/wiki/2017-01-03-to-2017-01-11)
