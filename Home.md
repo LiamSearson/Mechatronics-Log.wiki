@@ -8,8 +8,6 @@
 
 [25 October 2016 - Console 02 progress overview](https://github.com/LiamSearson/Mechatronics-Log/wiki/2016-10-25)
 
----------------------------------------------------------------------------------------------------------------------------
-
 ###November:
 
 [2 November 2016 - Console 06: maze, randomization, micro-stepping](https://github.com/LiamSearson/Mechatronics-Log/wiki/2016-11-02)
@@ -28,8 +26,6 @@
 
 [28 November 2016 through 5 December 2016 - Console 06: Collision avoidance, new UIs, and errors](https://github.com/LiamSearson/Mechatronics-Log/wiki/2016-11-28-to-2016-12-05)
 
----------------------------------------------------------------------------------------------------------------------------
-
 ###December:
 
 [6 December 2016 through 15 December 2016 - Console 06: UIs, Ballchecking, and aesthetics.](https://github.com/LiamSearson/Mechatronics-Log/wiki/2016-12-06-to-2016-12-15)
@@ -44,8 +40,6 @@
 [21 January 2017 through 2 February 2017 - Events, fixes, and mirrors](https://github.com/LiamSearson/Mechatronics-Log/wiki/2017-01-21-to-2017-02-02)
 
 [13 February 2017 through 23 February 2017 - Videos, 3D Printing, Infinity Mirror](https://github.com/LiamSearson/Mechatronics-Log/wiki/2017-02-13-to-2017-02-23)
-
----------------------------------------------------------------------------------------------------------------------------
 
 ###February:
 
