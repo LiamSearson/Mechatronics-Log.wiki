@@ -44,3 +44,11 @@
 [13 February 2017 through 23 February 2017 - Videos, 3D Printing, Infinity Mirror](https://github.com/LiamSearson/Mechatronics-Log/wiki/2017-02-13-to-2017-02-23)
 
 [28 February 2017 through 9 March 2017 - Infinity Mirror, Console 10](https://github.com/LiamSearson/Mechatronics-Log/wiki/2017-02-28-to-2017-03-09)
+
+### March:
+
+[3 March 2017 through 23 March 2017 - Console 4, Console 10, Spyrograph](https://github.com/LiamSearson/Mechatronics-Log/wiki/2017-03-13-to-2017-03-23)
+
+### April: 
+
+[3 April 2017 through 14 April 2017 - Console 10, Mirror, circuit boards](https://github.com/LiamSearson/Mechatronics-Log/wiki/2017-04-03-to-2017-04-14)
